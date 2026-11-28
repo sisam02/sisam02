@@ -13,13 +13,13 @@
 - ⚡ Fun fact **I enjoy turning ideas into projects, experimenting with new technologies, and figuring things out along the way.**
 - 🧑‍💻 Experience:
 
-  **Associate Software Engineer @Innovation Center Nepal (Seinxera) Apr 2026 — [Leaving Month] 2026**
+  **Associate Software Engineer @Innovation Center Nepal (Seinxera) Apr 2026 — Sept 2026**
 
   **Full-Stack Developer Intern @Fusemachines Dec 2025 — Mar 2026**
 
 ### Connect with me:
 
-<a href="https://github.com/sisan02" target="_blank" rel="noreferrer"><img align="center" src="https://skillicons.dev/icons?i=github" alt="GitHub" height="35" width="35"/></a>
+<a href="https://github.com/sisam02" target="_blank" rel="noreferrer"><img align="center" src="https://skillicons.dev/icons?i=github" alt="GitHub" height="35" width="35"/></a>
 <a href="https://www.linkedin.com/in/sisam-upadhyay-709179364/" target="_blank" rel="noreferrer"><img align="center" src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="35" width="35"/></a>
 <a href="sisamupadhyay17@gmail.comL" target="_blank" rel="noreferrer"><img align="center" src="https://skillicons.dev/icons?i=gmail" alt="Email" height="35" width="35"/></a>
 
