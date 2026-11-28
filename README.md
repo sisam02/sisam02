@@ -1,6 +1,6 @@
 # Hi 👋, I'm Sisam Upadhyay
 
-### Full Stack Developer | AI/ML Enthusiast | Aspiring Researcher
+### Full Stack Developer | AI/ML Enthusiast
 
 ![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=flat)
 
