@@ -21,7 +21,7 @@
 
 <a href="https://github.com/sisam02" target="_blank" rel="noreferrer"><img align="center" src="https://skillicons.dev/icons?i=github" alt="GitHub" height="35" width="35"/></a>
 <a href="https://www.linkedin.com/in/sisam-upadhyay-709179364/" target="_blank" rel="noreferrer"><img align="center" src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="35" width="35"/></a>
-<a href="sisamupadhyay17@gmail.comL" target="_blank" rel="noreferrer"><img align="center" src="https://skillicons.dev/icons?i=gmail" alt="Email" height="35" width="35"/></a>
+<!-- <a href="sisamupadhyay17@gmail.comL" target="_blank" rel="noreferrer"><img align="center" src="https://skillicons.dev/icons?i=gmail" alt="Email" height="35" width="35"/></a> -->
 
 ### Languages and Tools:
 
