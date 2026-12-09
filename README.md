@@ -10,7 +10,6 @@
 - 💬 Ask me about **React, Node.js, TypeScript, Python, REST APIs, and AI-powered applications.**
 - 🧠 I'm interested in **Artificial Intelligence, Machine Learning, and research-driven problem solving.**
 - 📫 How to reach me **sisamupadhyay17@gmail.com**
-- ⚡ Fun fact **I enjoy turning ideas into projects, experimenting with new technologies, and figuring things out along the way.**
 - 🧑‍💻 Experience:
 
   **Associate Software Engineer @Innovation Center Nepal (Seinxera) Apr 2026 — Sept 2026**
